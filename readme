@@ -1,0 +1,25 @@
+# Late Delivery Risk Prediction
+
+A Machine Learning project that predicts the risk of late delivery using supply chain data.
+
+**Technologies:** Python, Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn, Joblib.
+
+**Dataset:** DataCo SMART Supply Chain (180,519 records).
+
+**Algorithms:**
+- Logistic Regression
+- Random Forest Classifier
+
+**Best Model:** Random Forest
+
+**Test Accuracy:** 71.66%
+
+**How to Run:**
+```bash
+pip install -r requirements.txt
+python main.py
+```
+
+**Saved Model:** `late_delivery_model.pkl`
+
+**Future Scope:** Improve accuracy and develop a web-based prediction application.
